@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+.ipvcvenv/
+.ipvcproj/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Environment variables and secrets
+.env
+*.env
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+CLAUDE.md
+images/
